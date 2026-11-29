@@ -1567,6 +1567,72 @@
       "explanation": "The label and story identify this object as Traditional Grinding Bowl (Asanka).",
       "prompt": "Describe one detail you noticed and one question you still have.",
       "mysteryClue": ""
+    },
+    {
+      "id": "ART-014",
+      "published": true,
+      "demo": false,
+      "object": "Traditional Royal Slippers (Ahenema)",
+      "story": "Ahenema is a traditional, royal slipper worn by the Kings, Queens and children of the Akan, Ga, and Ewe ethnic groups in Ghana. This traditional slipper came to be worn by anyone to events such as festivals, funerals, wedding ceremonies and church.",
+      "sources": [
+        {
+          "title": "Wikipedia contributors · Ahenema · CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Ahenema"
+        }
+      ],
+      "shape": "generic",
+      "color": "#d9e5da",
+      "origin": "Ghana",
+      "flagKey": "gh",
+      "gallery": "africa",
+      "caseId": "Africa",
+      "inventoryId": "1002",
+      "donor": "The Appiah Family",
+      "wikipediaImageArticle": "https://en.wikipedia.org/wiki/Ahenema",
+      "printText": "Ahenema is a traditional, royal slipper worn by the Kings, Queens and children of the Akan, Ga, and Ewe ethnic groups in Ghana. This traditional slipper came to be worn by anyone to events such as festivals, funerals, wedding ceremonies and church.",
+      "wikipedia": {
+        "title": "Ahenema",
+        "url": "https://en.wikipedia.org/wiki/Ahenema",
+        "revision": 1381597518,
+        "license": "CC BY-SA 4.0",
+        "imported": "2026-11-29T23:47:34.546Z"
+      },
+      "referenceImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ahenema_slippers.jpg/1280px-Ahenema_slippers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "article": "https://en.wikipedia.org/wiki/Ahenema",
+        "title": "Ahenema",
+        "file": "Ahenema_slippers.jpg",
+        "author": "Darkemperror",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ahenema_slippers.jpg",
+        "checkedAt": "2026-11-29T23:47:34.545Z",
+        "alt": "Wikipedia reference image for Ahenema; not the school’s actual artifact."
+      },
+      "wikipediaImageAuto": true,
+      "photoCropX": 52,
+      "photoCropY": 48,
+      "photoPhrase": "",
+      "image": "assets/ART-014-878f0867927b92554eef.jpg",
+      "imageAlt": "Photograph of Traditional Royal Slippers (Ahenema)",
+      "imageCredit": "School museum photo",
+      "title": "Traditional Royal Slippers (Ahenema)",
+      "category": "Museum collection",
+      "period": "",
+      "material": "",
+      "summary": "Ahenema is a traditional, royal slipper worn by the Kings, Queens and children of the Akan, Ga, and Ewe ethnic groups in Ghana.",
+      "look": "Notice a detail that helps explain how this object was used.",
+      "connection": "What object today serves a similar purpose?",
+      "question": "Which object are you exploring?",
+      "choices": [
+        "Traditional Royal Slippers (Ahenema)",
+        "Abacus / Suanpan",
+        "Palace Furniture – Oriental Export Style"
+      ],
+      "answer": 0,
+      "explanation": "The label and story identify this object as Traditional Royal Slippers (Ahenema).",
+      "prompt": "Describe one detail you noticed and one question you still have.",
+      "mysteryClue": ""
     }
   ]
 }

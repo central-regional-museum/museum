@@ -1503,6 +1503,70 @@
       "explanation": "The label and story identify this object as Wooden Clogs (Klomp).",
       "prompt": "Describe one detail you noticed and one question you still have.",
       "mysteryClue": ""
+    },
+    {
+      "id": "ART-013",
+      "published": true,
+      "demo": false,
+      "object": "Traditional Grinding Bowl (Asanka)",
+      "story": "The asanka is a Ghanaian earthenware grinding bowl characterised by ridges on its inner surface. ",
+      "sources": [
+        {
+          "title": "Wikipedia contributors · Asanka · CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Asanka"
+        }
+      ],
+      "shape": "generic",
+      "color": "#d9e5da",
+      "origin": "Ghana",
+      "flagKey": "gh",
+      "gallery": "africa",
+      "caseId": "Africa",
+      "inventoryId": "1001",
+      "donor": "The Appiah Family",
+      "wikipediaImageArticle": "https://en.wikipedia.org/wiki/Asanka",
+      "printText": "The asanka is a Ghanaian earthenware grinding bowl characterised by ridges on its inner surface. It is a common kitchen tool in Ghanaian homes, usually accompanied by a wooden pestle or masher called an eta or tapoli in local languages. Often referred to as a \"traditional blender\" or \"pounding pot\", the asanka is particularly relied on in areas without electricity. The bowl is known by various names across different ethnic groups in Ghana; the Ga call it a kaa.",
+      "wikipedia": {
+        "title": "Asanka",
+        "url": "https://en.wikipedia.org/wiki/Asanka",
+        "revision": 1382651782,
+        "license": "CC BY-SA 4.0",
+        "imported": "2026-11-29T23:41:41.229Z"
+      },
+      "referenceImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Asanka_and_tapoli.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "article": "https://en.wikipedia.org/wiki/Asanka",
+        "title": "Asanka",
+        "file": "Asanka_and_tapoli.jpg",
+        "author": "Darkemperror",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Asanka_and_tapoli.jpg",
+        "checkedAt": "2026-11-29T23:41:41.228Z",
+        "alt": "Wikipedia reference image for Asanka; not the school’s actual artifact."
+      },
+      "wikipediaImageAuto": true,
+      "photoPhrase": "",
+      "image": "assets/ART-013-aa8c4362899f061c39c6.jpg",
+      "imageAlt": "Photograph of Traditional Grinding Bowl (Asanka)",
+      "imageCredit": "School museum photo",
+      "title": "Traditional Grinding Bowl (Asanka)",
+      "category": "Museum collection",
+      "period": "",
+      "material": "",
+      "summary": "The asanka is a Ghanaian earthenware grinding bowl characterised by ridges on its inner surface.",
+      "look": "Notice a detail that helps explain how this object was used.",
+      "connection": "What object today serves a similar purpose?",
+      "question": "Which object are you exploring?",
+      "choices": [
+        "Traditional Grinding Bowl (Asanka)",
+        "Abacus / Suanpan",
+        "Palace Furniture – Oriental Export Style"
+      ],
+      "answer": 0,
+      "explanation": "The label and story identify this object as Traditional Grinding Bowl (Asanka).",
+      "prompt": "Describe one detail you noticed and one question you still have.",
+      "mysteryClue": ""
     }
   ]
 }

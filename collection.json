@@ -932,18 +932,18 @@
       "period": "",
       "material": "",
       "summary": "African wax prints, Dutch wax prints, or Ankara are a type of common material for clothing in West Africa.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Look closely at the fan’s printed fabric. Which colors and repeating shapes catch your eye?",
+      "connection": "How do patterns on clothing or accessories communicate identity or mark a celebration today?",
+      "question": "Which earlier textile technique helped inspire African wax-print designs?",
       "choices": [
-        "African Ankara Print Holding Hand Fan",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Indonesian batik",
+        "European lace-making",
+        "Andean tapestry weaving"
       ],
       "answer": 0,
-      "explanation": "The label and story identify this object as African Ankara Print Holding Hand Fan.",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": "",
+      "explanation": "The story says Dutch merchants took inspiration from Indonesian batik designs and adapted prints for West African tastes.",
+      "prompt": "Compare this wax-print fan with the Japanese uchiwa. Describe one difference in their decoration and one question about how each was made.",
+      "mysteryClue": "Colorful wax-print cloth, with a story linking Indonesian batik and West African tastes, decorates this hand-held fan.",
       "photoCropX": 54,
       "image": "assets/ART-003-05cd7c88fa6f21b8f6de.jpg",
       "imageAlt": "Photograph of African Ankara Print Holding Hand Fan",
@@ -1001,18 +1001,18 @@
       "period": "",
       "material": "",
       "summary": "Uchiwa-e (団扇絵) are a genre of Japanese ukiyo-e woodblock print, which appear on rigid, paddle-shaped hand fans known as uchiwa (団扇).",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Notice the fan’s rigid, paddle-like outline and the picture fitted to its surface.",
+      "connection": "Where do you see art printed onto useful everyday objects today?",
+      "question": "What supports the printed paper on a traditional uchiwa fan?",
       "choices": [
-        "Uchiwa",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "A metal frame",
+        "A bamboo frame",
+        "A backing of woven cotton"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Uchiwa.",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "answer": 1,
+      "explanation": "The story describes printed washi paper cut to shape and pasted onto a skeletal bamboo frame.",
+      "prompt": "Compare this fan with the African Ankara print fan. How do the shape and decoration turn each practical object into something expressive?",
+      "mysteryClue": "A Japanese woodblock picture is cut to fit my rigid paddle shape and pasted onto a bamboo frame."
     },
     {
       "id": "ART-005",
@@ -1103,18 +1103,18 @@
       "period": "",
       "material": "",
       "summary": "Popocatépetl and Iztaccíhuatl refers to the volcanoes Popocatépetl (\"the Smoking Mountain\") and Iztaccíhuatl (\"White (like salt) woman\" in Nahuatl, sometimes called the Mujer Dormida \"sleeping woman\" in Spanish) in Iztaccíhuatl–Popocatépetl National Park, which overlook the Valley of Mexico and the various myths explaining their existence.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Look for shapes, figures, and repeated details. Which details would you ask the donor to explain?",
+      "connection": "How can a story give a mountain or another familiar place a cultural meaning?",
+      "question": "What natural landmarks share the names Popocatépetl and Iztaccíhuatl?",
       "choices": [
-        "Aztec Calendar (Popocatépetl and Iztaccíhuatl Mythology)",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Two rivers in Peru",
+        "Two islands in Greece",
+        "Two volcanoes overlooking the Valley of Mexico"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Aztec Calendar (Popocatépetl and Iztaccíhuatl Mythology).",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": "",
+      "answer": 2,
+      "explanation": "The story identifies Popocatépetl and Iztaccíhuatl as volcanoes and connects their names with a Nahua story told in several versions.",
+      "prompt": "Describe one detail on the object, then explain how the story connects a place with the princess Iztaccíhuatl and the warrior Popocatépetl.",
+      "mysteryClue": "My exhibit connects an Aztec calendar with a princess, a warrior, and two volcanoes overlooking the Valley of Mexico.",
       "donor": "The Ramirez-Castro Family"
     },
     {
@@ -1169,18 +1169,18 @@
       "period": "",
       "material": "",
       "summary": "The best known Mexican rag dolls are those whose origins can be traced back to México City with the creation of a workshop \"Centro de Capacitación Mazahua\", with the intentions to enhance income opportunities for the Mazahua-Otomí people after their migration to the larger cities, in search for a better future.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Notice the doll’s clothing, face, and hair. What details make it different from another doll you know?",
+      "connection": "How can making and selling a traditional craft support a community while also raising questions about who owns its designs?",
+      "question": "Why was the Centro de Capacitación Mazahua workshop created, according to the story?",
       "choices": [
-        "Muñeca Doll",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "To increase income opportunities for Mazahua-Otomí people",
+        "To replace handmade dolls with factory-made toys",
+        "To make every region use one identical doll design"
       ],
       "answer": 0,
-      "explanation": "The label and story identify this object as Muñeca Doll.",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "explanation": "The story says the workshop aimed to improve income opportunities for Mazahua-Otomí people who had moved to larger cities.",
+      "prompt": "Compare the Muñeca Doll with the Pueblo Storyteller. What details suggest different traditions, and what would you ask each maker?",
+      "mysteryClue": "My Mexican rag-doll tradition is linked with a Mazahua-Otomí workshop and hair generously braided with ribbons."
     },
     {
       "id": "ART-008",
@@ -1233,18 +1233,18 @@
       "period": "",
       "material": "",
       "summary": "Famille rose (French for \"pink family\") is a style of decoration in Chinese porcelain introduced in the 18th century and defined by pink overglaze enamel as the dominant colour.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Find the pink tones in the decoration. Notice how they work with the other colors and shapes.",
+      "connection": "How do the colors and decoration of a household object affect why someone chooses or treasures it?",
+      "question": "Which color gives famille rose porcelain its name?",
       "choices": [
-        "Famille Rose Chinese Porcelain",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Deep blue",
+        "Pink",
+        "Black"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Famille Rose Chinese Porcelain.",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "answer": 1,
+      "explanation": "Famille rose means “pink family”; the story identifies pink overglaze enamel as the style’s defining color.",
+      "prompt": "Compare this porcelain with the black lacquer Wall Art Panels. How do their colors and surface decoration create different effects?",
+      "mysteryClue": "My Chinese porcelain decoration belongs to the “pink family,” named for its pink overglaze enamel."
     },
     {
       "id": "ART-009",
@@ -1298,18 +1298,18 @@
       "period": "",
       "material": "",
       "summary": "A Storyteller Doll is a clay figurine made by the Pueblo people of New Mexico.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Look for the storyteller’s open mouth and the smaller figures gathered around the main figure.",
+      "connection": "Who shares family or community stories with you, and how might an object help preserve those memories?",
+      "question": "Whom did Helen Cordero’s first contemporary storyteller figure represent?",
       "choices": [
-        "Pueblo Storyteller",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "A visiting art collector",
+        "A childhood teacher",
+        "Her grandfather, Santiago Quintana"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Pueblo Storyteller.",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "answer": 2,
+      "explanation": "The story says Helen Cordero’s first storyteller represented her grandfather, Santiago Quintana, a tribal storyteller.",
+      "prompt": "Describe how the figures show someone telling a story and others listening. What family or community story would you preserve in an object?",
+      "mysteryClue": "Made in a Pueblo pottery tradition, I show an open-mouthed storyteller with smaller listeners gathered nearby."
     },
     {
       "id": "ART-010",
@@ -1363,18 +1363,18 @@
       "period": "",
       "material": "",
       "summary": "Worry beads or komboloi/kompoloi (Greek: κομπολόι, IPA: [ko(m)boˈloi̯], 'bead collection'; plural: κομπολόγια, IPA: [ko(m)boˈloʝa]) is a string of beads manipulated with one or two hands and used to pass time in Greek and Cypriot culture.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Follow the string of beads with your eyes. Imagine how someone might move them through one or both hands.",
+      "connection": "What small objects do people handle while waiting, thinking, or relaxing today?",
+      "question": "How are komboloi used in Greek and Cypriot culture, according to the story?",
       "choices": [
-        "Komboloi (Worry Beads)",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Moved through the hands to pass time",
+        "Moved along rods to calculate totals",
+        "Used for religious or ceremonial counting"
       ],
       "answer": 0,
-      "explanation": "The label and story identify this object as Komboloi (Worry Beads).",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "explanation": "The story describes worry beads as beads manipulated with one or two hands to pass time, with no religious or ceremonial purpose.",
+      "prompt": "Compare these beads with the abacus. How can similar small parts serve different purposes?",
+      "mysteryClue": "In Greek and Cypriot culture, my beads pass through the hands to pass the time; I am not a counting frame or prayer beads."
     },
     {
       "id": "ART-011",
@@ -1427,18 +1427,18 @@
       "period": "",
       "material": "",
       "summary": "The evil eye is a supernatural belief in a curse brought about by a malevolent glare, usually inspired by envy.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Notice the eye motif. How does its shape draw your attention?",
+      "connection": "Compare this amulet with the Foo Dogs. How do different cultures express a wish for protection through objects?",
+      "question": "According to the belief described in the story, what is an evil-eye amulet intended to protect against?",
       "choices": [
-        "Greek Protective Eye (Mati)",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Damage from road salt",
+        "Misfortune associated with an envious glare",
+        "Strong wind during a flight"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Greek Protective Eye (Mati).",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "answer": 1,
+      "explanation": "The story describes a cultural belief that an envious or malevolent glare can cause misfortune and that amulets can offer protection against it.",
+      "prompt": "Compare the eye motif with the guardian figures on the Foo Dogs. Describe how each object communicates protection.",
+      "mysteryClue": "My eye-shaped motif belongs to a tradition of protective amulets associated with a belief about envious glances."
     },
     {
       "id": "ART-012",
@@ -1491,18 +1491,18 @@
       "period": "",
       "material": "",
       "summary": "A klomp (Dutch: [klɔmp] , plural klompen [ˈklɔmpə(n)] ) is a whole-foot clog from the Netherlands.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Notice the clog’s enclosed shape and wooden surface. Compare its form with a shoe you wear.",
+      "connection": "What kinds of footwear are strongly associated with a place, profession, or special occasion today?",
+      "question": "Which country is strongly associated with the klomp as a national symbol?",
       "choices": [
-        "Wooden Clogs (Klomp)",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Japan",
+        "Ghana",
+        "The Netherlands"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Wooden Clogs (Klomp).",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "answer": 2,
+      "explanation": "The story identifies the klomp as a whole-foot clog from the Netherlands and one of the country’s national symbols.",
+      "prompt": "Compare the wooden clogs with the Ghanaian Ahenema slippers. What differences in shape and cultural associations do their stories reveal?",
+      "mysteryClue": "A whole-foot wooden clog, I am associated with the Netherlands alongside tulips and windmills."
     },
     {
       "id": "ART-013",
@@ -1555,18 +1555,18 @@
       "period": "",
       "material": "",
       "summary": "The asanka is a Ghanaian earthenware grinding bowl characterised by ridges on its inner surface.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Look inside the bowl. Notice the ridges and think about how texture could help with grinding.",
+      "connection": "Compare this grinding bowl with a kitchen tool used in your home. How does the working surface affect what it can do?",
+      "question": "What feature characterizes the inside of an asanka grinding bowl?",
       "choices": [
-        "Traditional Grinding Bowl (Asanka)",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "Ridges on its inner surface",
+        "A woven cotton lining",
+        "A flat metal cutting edge"
       ],
       "answer": 0,
-      "explanation": "The label and story identify this object as Traditional Grinding Bowl (Asanka).",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "explanation": "The story describes the asanka as a Ghanaian earthenware grinding bowl with ridges on its inner surface.",
+      "prompt": "Sketch or describe the ridges inside the bowl. Explain how its texture might help someone prepare food.",
+      "mysteryClue": "I am a Ghanaian earthenware bowl whose ridged inner surface helps with grinding."
     },
     {
       "id": "ART-014",
@@ -1621,18 +1621,18 @@
       "period": "",
       "material": "",
       "summary": "Ahenema is a traditional, royal slipper worn by the Kings, Queens and children of the Akan, Ga, and Ewe ethnic groups in Ghana.",
-      "look": "Notice a detail that helps explain how this object was used.",
-      "connection": "What object today serves a similar purpose?",
-      "question": "Which object are you exploring?",
+      "look": "Notice the shape and decoration of the slippers. Which details would you like to ask the maker about?",
+      "connection": "When does footwear communicate celebration, identity, or status in your community?",
+      "question": "Which statement matches the story of Ahenema slippers?",
       "choices": [
-        "Traditional Royal Slippers (Ahenema)",
-        "Abacus / Suanpan",
-        "Palace Furniture – Oriental Export Style"
+        "They originated as whole-foot wooden clogs in the Netherlands",
+        "They were royal footwear and later came to be worn more widely at special events",
+        "They have always been reserved only for royalty"
       ],
-      "answer": 0,
-      "explanation": "The label and story identify this object as Traditional Royal Slippers (Ahenema).",
-      "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "answer": 1,
+      "explanation": "The story describes Ahenema as royal slippers of Akan, Ga, and Ewe groups in Ghana that later came to be worn by anyone at events such as festivals and weddings.",
+      "prompt": "Compare Ahenema slippers with the Dutch wooden clogs. How can two kinds of footwear tell different stories about place and identity?",
+      "mysteryClue": "From Ghana, my slippers were associated with royalty before being worn more widely at festivals, weddings, and other events."
     }
   ]
 }

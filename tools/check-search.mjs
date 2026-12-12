@@ -1,0 +1,43 @@
+import fs from 'node:fs/promises';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const source = await fs.readFile(new URL('../app.js', import.meta.url), 'utf8');
+const context = {};
+vm.createContext(context);
+// The actual browser search functions precede the DOM-dependent application.
+vm.runInContext(source.slice(0, source.indexOf("const main=document.querySelector('main');")), context);
+const {searchCollection} = context;
+const {exhibits} = JSON.parse(await fs.readFile(new URL('../collection.json', import.meta.url), 'utf8'));
+const ids = (query, category = '', gallery = '') => Array.from(searchCollection(exhibits, query, category, gallery), e => e.id);
+
+assert.deepEqual(ids('1001'), ['ART-013']);
+assert.deepEqual(ids('4001'), ['ART-010']);
+assert.deepEqual(ids('5001'), ['4001']);
+assert.deepEqual(ids('4000'), ['3000']);
+assert.deepEqual(ids('5000'), ['4000']);
+assert.deepEqual(ids('3000'), [], 'A retired numeric URL ID must not masquerade as a printed exhibit number.');
+assert.deepEqual(ids(' No. 1001 '), ['ART-013']);
+assert.deepEqual(ids('exhibit #4001'), ['ART-010']);
+assert.deepEqual(ids('art-013'), ['ART-013'], 'Permanent ART IDs remain searchable.');
+assert(ids('  nEtHeRlAnDs  ').includes('ART-012'));
+assert(ids('Ghana').includes('ART-013') && ids('Ghana').includes('ART-014'));
+assert.deepEqual(ids('local history'), ['7000', '7001']);
+assert.deepEqual(ids('New Jersey'), ['7000', '7001']);
+assert(ids('north america').includes('ART-009'));
+assert(ids('muneca').includes('ART-007'), 'Unaccented typing should find accented object names.');
+assert(ids('Santiago Quintana').includes('ART-009'), 'Search includes the full exhibit story.');
+assert.deepEqual(ids('Netherlands 4003'), ['ART-012'], 'Words may match different label fields.');
+assert.equal(ids('').length, exhibits.filter(e => e.published !== false).length);
+assert.deepEqual(ids('anything-absent-from-the-museum'), []);
+const europe = searchCollection(exhibits, '', '', 'europe');
+assert(europe.length > 0 && europe.every(e => e.gallery === 'europe'));
+assert.equal(searchCollection(exhibits, '', 'unknown-category').length, 0);
+assert.equal(searchCollection(exhibits, 'Ghana', '', 'europe').length, 0);
+assert.equal(searchCollection([{id:'9900', title:'Legacy exhibit'}], '9900').length, 1, 'Numeric IDs still work when no printed number is assigned.');
+assert.equal(searchCollection([{id:'draft', published:false, inventoryId:'9900'}], '9900').length, 0);
+assert.equal(searchCollection([{id:'unicode', title:'団扇'}], '団扇').length, 1);
+assert.equal(searchCollection([{id:'different', title:'Bowl'}], '団扇').length, 0, 'Non-Latin queries must not become an empty match.');
+assert.equal(searchCollection(undefined).length, 0);
+assert(source.includes('No. ${esc(e.inventoryId||e.id)}</p>'), 'Passport stamp cards display the printed exhibit number.');
+console.log('PASS: printed exhibit numbers resolve correctly; permanent ART IDs, countries, galleries, full stories, accents and combined filters work; drafts stay hidden.');

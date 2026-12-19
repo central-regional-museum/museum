@@ -1699,6 +1699,71 @@
       "image": "assets/ART-015-5e0da2ba389226d6a010.jpg",
       "imageAlt": "Photograph of Newspaper (Obama Win) ",
       "imageCredit": "School museum photo"
+    },
+    {
+      "id": "ART-016",
+      "published": true,
+      "demo": false,
+      "object": "Ice Bucket (Legacy Collection inspired by The Chinese Zhou Dynasty)",
+      "story": "The Zhou dynasty ( JOH; Chinese: 周; pinyin: Zhōu, pronunciation: [ʈʂóʊ]) was a royal dynasty of China that existed for 790 years from c. 1046 BC until 256 BC, the longest span of any dynasty in Chinese history. During the Western Zhou period (c. 1046 – 771 BC), the royal house, surnamed Ji, had military control over territories centered on the Wei River valley and North China Plain. Even as Zhou suzerainty became increasingly ceremonial over the following Eastern Zhou period (771–256 BC), the political system created by the Zhou royal house survived in some form for several additional centuries. A date of 1046 BC for the Zhou's establishment is supported by the Xia–Shang–Zhou Chronology Project and David Pankenier, after David Nivison and Edward L. Shaughnessy had previously dated the establishment to 1045 BC.\nThe later Eastern Zhou period is itself roughly divided into two parts. During the Spring and Autumn period (c. 771 – c. 481 BC), power became increasingly decentralized as the authority of the royal house diminished. The Warring States period (c. 475 – 221 BC) that followed saw large-scale warfare and consolidation among what had formerly been Zhou client states, until the Zhou were formally extinguished by the state of Qin in 256 BC. The Qin ultimately founded the imperial Qin dynasty in 221 BC after conquering all of China.\nThe Zhou period is often considered to be the zenith for the craft of Chinese bronzeware. The later Zhou period is also famous for the advent of three major Chinese philosophies: Confucianism, Taoism and Legalism. The Zhou dynasty also spans the period when the predominant form of written Chinese became seal script, which evolved from the earlier oracle bone and bronze scripts. By the dynasty's end, an immature form of clerical script had also emerged.",
+      "sources": [
+        {
+          "title": "Wikipedia contributors · Zhou dynasty · CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Zhou_dynasty"
+        }
+      ],
+      "shape": "generic",
+      "color": "#d9e5da",
+      "origin": "Taiwan",
+      "flagKey": "tw",
+      "gallery": "asia",
+      "caseId": "Asia",
+      "inventoryId": "2010",
+      "donor": "The Vadeika Family",
+      "wikipediaImageArticle": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+      "printText": "The Zhou dynasty ( JOH; Chinese: 周; pinyin: Zhōu, pronunciation: [ʈʂóʊ]) was a royal dynasty of China that existed for 790 years from c. 1046 BC until 256 BC, the longest span of any dynasty in Chinese history. During the Western Zhou period (c. 1046 – 771 BC), the royal house, surnamed Ji, had military control over territories centered on the Wei River valley and North China Plain. ",
+      "wikipedia": {
+        "title": "Zhou dynasty",
+        "url": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+        "revision": 1391323882,
+        "license": "CC BY-SA 4.0",
+        "imported": "2026-12-19T20:35:32.176Z"
+      },
+      "referenceImage": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Zhou_dynasty_1000_BC.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "article": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+        "title": "Zhou dynasty",
+        "file": "Zhou_dynasty_1000_BC.png",
+        "author": "Territories_of_Dynasties_in_China.gif: Ian Kiu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Zhou_dynasty_1000_BC.png",
+        "checkedAt": "2026-12-19T20:35:32.176Z",
+        "alt": "Wikipedia reference image for Zhou dynasty; not the school’s actual artifact."
+      },
+      "wikipediaImageAuto": true,
+      "photoCropX": 53,
+      "photoPhrase": "",
+      "image": "assets/ART-016-b9967c1cb00a1ece7df2.jpg",
+      "imageAlt": "Photograph of Ice Bucket (Legacy Collection inspired by The Chinese Zhou Dynasty)",
+      "imageCredit": "School museum photo",
+      "title": "Ice Bucket (Legacy Collection inspired by The Chinese Zhou Dynasty)",
+      "category": "Museum collection",
+      "period": "",
+      "material": "",
+      "summary": "The Zhou dynasty ( JOH; Chinese: 周; pinyin: Zhōu, pronunciation: [ʈʂóʊ]) was a royal dynasty of China that existed for 790 years from c.",
+      "look": "Notice a detail that helps explain how this object was used.",
+      "connection": "What object today serves a similar purpose?",
+      "question": "Which object are you exploring?",
+      "choices": [
+        "Ice Bucket (Legacy Collection inspired by The Chinese Zhou Dynasty)",
+        "Abacus / Suanpan",
+        "Palace Furniture – Oriental Export Style"
+      ],
+      "answer": 0,
+      "explanation": "The label and story identify this object as Ice Bucket (Legacy Collection inspired by The Chinese Zhou Dynasty).",
+      "prompt": "Describe one detail you noticed and one question you still have.",
+      "mysteryClue": ""
     }
   ]
 }

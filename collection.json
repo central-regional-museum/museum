@@ -1693,7 +1693,12 @@
       "answer": 0,
       "explanation": "The label and story identify this object as Newspaper (Obama Win) .",
       "prompt": "Describe one detail you noticed and one question you still have.",
-      "mysteryClue": ""
+      "mysteryClue": "",
+      "photoCropX": 48,
+      "photoCropY": 35,
+      "image": "assets/ART-015-5e0da2ba389226d6a010.jpg",
+      "imageAlt": "Photograph of Newspaper (Obama Win) ",
+      "imageCredit": "School museum photo"
     }
   ]
 }

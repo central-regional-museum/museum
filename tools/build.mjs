@@ -13,7 +13,6 @@ const importIndex=args.indexOf('--import');
 if(importIndex>=0){const f=args[importIndex+1];if(!f)throw Error('Provide a backup JSON path after --import.');const data=JSON.parse(await fs.readFile(f,'utf8'));if(data.format!=='object-stories-collection'||data.version!==1)throw Error('Not a collection backup.');settings=data.settings;items=data.exhibits;}
 const report=context.window.MuseumCore.validate(settings,items,{classroom});
 for(const e of (Array.isArray(items)?items:[]))if(e&&typeof e==='object'&&e.published!==false)for(const field of ['image','audio'])if(e[field]&&context.window.MuseumCore.localAsset(e[field])){try{await fs.access(path.join(root,e[field]))}catch{report.errors.push('Exhibit '+e.id+': missing '+e[field]);}}
-if(classroom&&!settings.passportReady)report.errors.push('Teacher must verify the school-owned passport template link and mark it ready.');
 for(const w of report.warnings)console.log('REVIEW: '+w);
 if(report.errors.length){console.error(report.errors.map(e=>'ERROR: '+e).join('\n'));process.exitCode=1;}else{
  const registryFile=path.join(root,'stamp-designs.js');
@@ -24,7 +23,8 @@ if(report.errors.length){console.error(report.errors.map(e=>'ERROR: '+e).join('\
  const dist=path.join(root,'dist');await fs.mkdir(dist,{recursive:true});
  // Only remove the known build destination, never the source project or user folders.
  for(const f of await fs.readdir(dist))await fs.rm(path.join(dist,f),{recursive:true,force:true});
- await fs.writeFile(path.join(dist,'blank-museum-passport-google-docs.docx'),blankPassportDocx(settings,items));
+ const passportFile='blank-museum-passport-google-docs.docx';
+ await fs.writeFile(path.join(dist,passportFile),blankPassportDocx(settings,items));
  for(const file of ['passport-help.html','student-help.js','student-help.css'])await fs.copyFile(path.join(root,file),path.join(dist,file));
  await fs.cp(path.join(root,'assets/guides'),path.join(dist,'assets/guides'),{recursive:true});
  for(const file of ['museum-theme.css','museum-map.css','museum-map.js','student-spacing.css','flag-images-1.js','flag-images-2.js','flag-images-3.js','flag-images-4.js','install.html','flag-catalog.json','museum-labels.js','placards-png.js','wardrobe.js','museum-save.js','backup-folder.js','backup-reminder.js','museum-mark.svg','wandering-compass.svg','header-compass-mark.svg','header-bearings.svg','journey-route.js','museum-icon-192.png','museum-icon-512.png','device-shortcut.js','home-screen.css','student-app.svg','student-app-180.png','student-app-192.png','student-app-512.png','sw.js','offline.html','color-break.html','color-break.js','color-break.css','wiki-photos.js','trophy-client.js','visits.js','brand.js','progress-notices.js','puzzle.html','puzzle.js','journey-games.js','journey-theme.css','site-fun.js','index.html','style.css','app.js','passport-rules.js','teacher-check.js','teacher-check.html','polish.js','vault.js','discoveries.js','compass-dial.js','stamp-system.js','stamp-designs.js','exchange.js','curiosity.js','boot.js','journey.html','collection-core.js','placards.html','placards-tools.html','photo-card.js','photo-card.css','placards.css','placards.js','explorer.html','explorer.css','explorer.js','explorer-options.js','CHARACTER_CREDITS.txt','.nojekyll'])await fs.copyFile(path.join(root,file),path.join(dist,file));
@@ -51,6 +51,17 @@ if(report.errors.length){console.error(report.errors.map(e=>'ERROR: '+e).join('\
  await fs.cp(path.join(root,'shortcuts'),path.join(dist,'shortcuts'),{recursive:true});
  await fs.mkdir(path.join(dist,'assets/flags'),{recursive:true});
  await fs.cp(path.join(root,'assets/flags'),path.join(dist,'assets/flags'),{recursive:true});
+ if(classroom){
+   const passport=await fs.readFile(path.join(dist,passportFile));
+   if(passport.length<22 || passport.readUInt32LE(0)!==0x04034b50 ||
+      passport.readUInt32LE(passport.length-22)!==0x06054b50 || !passport.includes('word/document.xml')){
+     throw Error('The downloadable classroom passport is missing its Word document.');
+   }
+   for(const page of ['app.js','passport-help.html']){
+     const source=await fs.readFile(path.join(dist,page),'utf8');
+     if(!source.includes('href="'+passportFile+'"'))throw Error(page+' must link to the downloadable classroom passport.');
+   }
+ }
  // Include only reference thumbnails used by published entries. Teacher photos take priority.
  for (const entry of published) {
    const thumbnail = entry.referenceImage?.localPath;

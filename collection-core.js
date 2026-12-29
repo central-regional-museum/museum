@@ -12,7 +12,6 @@ function validate(settings,items,{classroom=false}={}){
  if(settings.gameRounds!==undefined&&(!Number.isInteger(settings.gameRounds)||settings.gameRounds<1||settings.gameRounds>20))errors.push('Game rounds must be a whole number between 1 and 20.');
  if(!text(settings.title))errors.push('Museum title is required.');
  for(const key of ['passportTemplateUrl','publicBaseUrl'])if(settings[key]&&!https(settings[key]))errors.push(key+' must be an HTTPS URL.');
- if(settings.passportReady&&!settings.passportTemplateUrl)errors.push('Passport is marked ready but its link is missing.');
  if(classroom&&settings.demoMode)errors.push('Turn off demo mode before a classroom release.');
  if(items.some(e=>!e||typeof e!=='object'||Array.isArray(e)))return{errors:['Every exhibit must be an object.'],warnings};
  const published=items.filter(e=>e.published!==false);

@@ -1829,6 +1829,70 @@
       "explanation": "The label and story identify this object as Art Deco Ashtray.",
       "prompt": "Describe one detail you noticed and one question you still have.",
       "mysteryClue": ""
+    },
+    {
+      "id": "ART-018",
+      "published": true,
+      "demo": false,
+      "object": "Monmouth County Map",
+      "story": "Monmouth County  is a county located in the central portion of the U.S. state of New Jersey. It is bordered to its west by Mercer and Middlesex Counties, to its south by Ocean County, to its east by the Atlantic Ocean, and to its north by the Raritan Bay (sharing a border with the boroughs of Staten Island, Brooklyn, and Queens in New York City, across it). Monmouth County's geographic area comprises 30% water. The county forms part of the New York metropolitan area. Monmouth County calls itself The Place You Want to Be. The county is part of the Jersey Shore region of the state.\n",
+      "sources": [
+        {
+          "title": "Wikipedia contributors · Monmouth County, New Jersey · CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Monmouth_County,_New_Jersey"
+        }
+      ],
+      "shape": "generic",
+      "color": "#d9e5da",
+      "origin": "United States of America",
+      "flagKey": "us",
+      "gallery": "north-america",
+      "caseId": "North America",
+      "inventoryId": "5007",
+      "wikipediaImageArticle": "https://en.wikipedia.org/wiki/Monmouth_County,_New_Jersey",
+      "printText": "Monmouth County () is a county located in the central portion of the U.S. state of New Jersey. It is bordered to its west by Mercer and Middlesex Counties, to its south by Ocean County, to its east by the Atlantic Ocean, and to its north by the Raritan Bay (sharing a border with the boroughs of Staten Island, Brooklyn, and Queens in New York City, across it). Monmouth County's geographic area comprises 30% water. The county forms part of the New York metropolitan area.",
+      "wikipedia": {
+        "title": "Monmouth County, New Jersey",
+        "url": "https://en.wikipedia.org/wiki/Monmouth_County,_New_Jersey",
+        "revision": 1393802240,
+        "license": "CC BY-SA 4.0",
+        "imported": "2026-12-30T18:54:00.535Z"
+      },
+      "referenceImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sandy_Hook_Lighthouse_October_2020_002.jpg/1280px-Sandy_Hook_Lighthouse_October_2020_002.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "article": "https://en.wikipedia.org/wiki/Monmouth_County,_New_Jersey",
+        "title": "Monmouth County, New Jersey",
+        "file": "Sandy_Hook_Lighthouse_October_2020_002.jpg",
+        "author": "King of Hearts",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Sandy_Hook_Lighthouse_October_2020_002.jpg",
+        "checkedAt": "2026-12-30T18:54:00.535Z",
+        "alt": "Wikipedia reference image for Monmouth County, New Jersey; not the school’s actual artifact."
+      },
+      "wikipediaImageAuto": true,
+      "donor": "The Vanhise Family",
+      "photoPhrase": "",
+      "image": "assets/ART-018-8073c96bf9d1f4c1a1cf.jpg",
+      "imageAlt": "Photograph of Monmouth County Map",
+      "imageCredit": "School museum photo",
+      "title": "Monmouth County Map",
+      "category": "Museum collection",
+      "period": "",
+      "material": "",
+      "summary": "Monmouth County  is a county located in the central portion of the U.S.",
+      "look": "Notice a detail that helps explain how this object was used.",
+      "connection": "What object today serves a similar purpose?",
+      "question": "Which object are you exploring?",
+      "choices": [
+        "Monmouth County Map",
+        "Abacus / Suanpan",
+        "Palace Furniture – Oriental Export Style"
+      ],
+      "answer": 0,
+      "explanation": "The label and story identify this object as Monmouth County Map.",
+      "prompt": "Describe one detail you noticed and one question you still have.",
+      "mysteryClue": ""
     }
   ]
 }

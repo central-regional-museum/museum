@@ -1764,6 +1764,71 @@
       "explanation": "The label and story identify this object as Ice Bucket (Legacy Collection inspired by The Chinese Zhou Dynasty).",
       "prompt": "Describe one detail you noticed and one question you still have.",
       "mysteryClue": ""
+    },
+    {
+      "id": "ART-017",
+      "published": true,
+      "demo": false,
+      "object": "Art Deco Ashtray",
+      "story": "Art Deco (French: [aʁ deko]), short for the French Arts décoratifs ([aʁ dekoratif]; lit. 'Decorative Arts'), is a style of visual arts, architecture, and product design that first appeared in Paris in the 1910s just before World War I and flourished internationally during the 1920s to early 1930s, through styling and design of the exterior and interior of anything from large structures to small objects, including clothing, fashion, and jewelry. ",
+      "sources": [
+        {
+          "title": "Wikipedia contributors · Art Deco · CC BY-SA 4.0",
+          "url": "https://en.wikipedia.org/wiki/Art_Deco"
+        }
+      ],
+      "shape": "generic",
+      "color": "#d9e5da",
+      "origin": "France",
+      "flagKey": "fr",
+      "gallery": "europe",
+      "caseId": "Europe",
+      "inventoryId": "4004",
+      "donor": "The Sisia Family",
+      "wikipediaImageArticle": "https://en.wikipedia.org/wiki/Art_Deco",
+      "printText": "Art Deco (French: [aʁ deko]), short for the French Arts décoratifs ([aʁ dekoratif]; lit. 'Decorative Arts'), is a style of visual arts, architecture, and product design that first appeared in Paris in the 1910s just before World War I and flourished internationally during the 1920s to early 1930s, through styling and design of the exterior and interior of anything from large structures to small objects, including clothing, fashion, and jewelry. ",
+      "wikipedia": {
+        "title": "Art Deco",
+        "url": "https://en.wikipedia.org/wiki/Art_Deco",
+        "revision": 1392547287,
+        "license": "CC BY-SA 4.0",
+        "imported": "2026-12-30T18:40:08.060Z"
+      },
+      "referenceImage": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chrysler_Building_1_%284684845155%29.jpg/1280px-Chrysler_Building_1_%284684845155%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "article": "https://en.wikipedia.org/wiki/Art_Deco",
+        "title": "Art Deco",
+        "file": "Chrysler_Building_1_(4684845155).jpg",
+        "author": "Tony Hisgett from Birmingham, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Chrysler_Building_1_(4684845155).jpg",
+        "checkedAt": "2026-12-30T18:40:08.059Z",
+        "alt": "Wikipedia reference image for Art Deco; not the school’s actual artifact."
+      },
+      "wikipediaImageAuto": true,
+      "photoCropY": 34,
+      "photoPhrase": "",
+      "image": "assets/ART-017-ca679132f5e59c86e7d9.jpg",
+      "imageAlt": "Photograph of Art Deco Ashtray",
+      "imageCredit": "School museum photo",
+      "title": "Art Deco Ashtray",
+      "category": "Museum collection",
+      "period": "",
+      "material": "",
+      "summary": "Art Deco (French: [aʁ deko]), short for the French Arts décoratifs ([aʁ dekoratif]; lit.",
+      "look": "Notice a detail that helps explain how this object was used.",
+      "connection": "What object today serves a similar purpose?",
+      "question": "Which object are you exploring?",
+      "choices": [
+        "Art Deco Ashtray",
+        "Abacus / Suanpan",
+        "Palace Furniture – Oriental Export Style"
+      ],
+      "answer": 0,
+      "explanation": "The label and story identify this object as Art Deco Ashtray.",
+      "prompt": "Describe one detail you noticed and one question you still have.",
+      "mysteryClue": ""
     }
   ]
 }
